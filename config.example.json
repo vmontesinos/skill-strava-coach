@@ -1,0 +1,17 @@
+{
+  "strava": {
+    "client_id": "YOUR_CLIENT_ID",
+    "client_secret": "YOUR_CLIENT_SECRET",
+    "refresh_token": "YOUR_REFRESH_TOKEN"
+  },
+  "athlete": {
+    "ftp": 0,
+    "lthr": 0,
+    "running_threshold_pace_min_km": "0:00",
+    "swim_css_min_100m": "0:00"
+  },
+  "zones": {
+    "power_pct_ftp":   [0, 55, 75, 90, 105, 120, 999],
+    "hr_pct_lthr":     [0, 81, 89, 93, 100, 103, 999]
+  }
+}

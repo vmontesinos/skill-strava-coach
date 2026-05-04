@@ -1,0 +1,27 @@
+# Credenciales (NO SUBIR)
+.email_credentials
+config.json
+
+# Logs
+*.log
+heartbeat.log
+
+# Datos
+.decision_log.json
+.coach_memory.json
+.hrv_log.json
+.heartbeat_msg.txt
+.heartbeat_email.html
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# OS
+.DS_Store
+.idea/
+*.swp
